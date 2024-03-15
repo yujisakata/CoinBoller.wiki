@@ -9,7 +9,8 @@ Players use X,Y coordinates and a command (mark as mine, suspect, unknown) to in
 The game tracks the number of unrevealed cells (N-OPEN) and checks for win/lose conditions.
 Winning involves uncovering all non-mine cells, while losing occurs by hitting a mine.
 
-# Data Structures: The code utilizes various data structures to represent the game's state:
+# Data Structures
+## The code utilizes various data structures to represent the game's state:
 
 * MAP-CONF: Stores configuration for the difficulty level (likely the number of mines).
 * GAME-MAP: A two-dimensional array representing the game board. Cells contain information like "unknown", "mine", or the number of nearby mines.
@@ -17,7 +18,8 @@ Winning involves uncovering all non-mine cells, while losing occurs by hitting a
 * CURRENT-TIME: Stores the current time used for generating random numbers (seeding).
 * CHK-STACK: A stack data structure used to track cells during mine reveal (when a safe cell is opened).
 
-# Functions: The code includes various functions (paragraphs) that perform specific tasks:
+# Functions
+## The code includes various functions (paragraphs) that perform specific tasks:
 
 * INIT: Initializes the game by setting up the board, placing mines, and displaying the welcome message.
 * DISP: Displays the current game board to the player.
